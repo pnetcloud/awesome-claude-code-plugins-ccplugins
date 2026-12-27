@@ -77,6 +77,7 @@
 - [ai-meeting](./plugins/ai-meeting)
 - [craftsman](./plugins/craftsman)
 - [rote](./plugins/rote)
+- [Plex AI](https://github.com/pnetcloud/plex-ai) —— 配置专业编码代理及各角色的模型档位，并校验任务交接。
 
 ### 自动化运维
 - [deployment-engineer](./plugins/deployment-engineer)
